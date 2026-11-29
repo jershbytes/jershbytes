@@ -1,6 +1,3 @@
-<div align="center">
-  <img src=".github/assets/tux-linux-penguin.gif" alt="tux-linux-penguin" width="100"/> 
-</div>
 <pre>
 ┌─ jersh@devops ───────────────────────────────────────────────┐
 │                                                              │
